@@ -30,3 +30,7 @@ Komponen integrasi open.mp / SA-MP:
 ## Contributors:
 - Kallzzxa [`Github`](https://github.com/Kallzzxa)
 - rezzlyn [`Github`](https://github.com/rezzylrn)
+
+## Powered By Ai
+
+- Development assistance powered by Ai.
